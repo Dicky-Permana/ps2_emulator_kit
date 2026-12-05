@@ -1,0 +1,27 @@
+[package]
+name = "ps2_emulator_kit"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Core graphics - wgpu 0.19 with compatible features
+wgpu = { version = "0.19", features = ["dx12", "metal", "webgl", "vulkan-portability", "wgc", "wgsl", "naga"] }
+winit = "0.29"
+pollster = "0.3"
+bytemuck = { version = "1.14", features = ["derive"] }
+
+# BIOS handling
+walkdir = "2"
+sha2 = "0.10"
+
+# Binary parsing
+goblin = "0.7"          # ELF, PE, Mach-O parsing
+scroll = "0.11"         # Binary reading
+
+# Utilities
+clap = { version = "4.4", features = ["derive", "env"] }
+anyhow = "1.0"
+log = "0.4"
+env_logger = "0.11"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
