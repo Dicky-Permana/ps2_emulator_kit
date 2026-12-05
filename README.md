@@ -81,7 +81,7 @@ brew install moltenvk
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/ps2_emulator_kit.git
+git clone https://github.com/Dicky-Permana/ps2_emulator_kit.git
 cd ps2_emulator_kit
 
 # 2. Build in release mode (optimized)
@@ -365,8 +365,8 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/ps2_emulator_kit/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/ps2_emulator_kit/discussions)
+- **Issues**: [GitHub Issues](github.com/Dicky-Permana/ps2_emulator_kit/issues)
+- **Discussions**: [GitHub Discussions](github.com/Dicky-Permana/ps2_emulator_kit/discussions)
 
 ---
 
